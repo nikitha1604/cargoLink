@@ -1,0 +1,6 @@
+seed,containers_count,shipments_count,distribution,initial_fill_pct,algorithm,utilization_pct,unmatched_pct,total_cost,cost_saving_pct,execution_time_ms,total_assignments
+42,15,40,uniform,30.0,first_fit,28.17,34.82,16254.84,80.82,0.087,26
+42,15,40,uniform,30.0,best_fit,28.17,34.82,14667.01,82.69,0.125,26
+42,15,40,uniform,30.0,first_fit_decreasing,29.0,32.92,16688.29,80.31,0.088,23
+42,15,40,uniform,30.0,weighted_score,28.17,34.82,14017.11,83.46,0.737,26
+42,15,40,uniform,30.0,ortools_optimal,28.17,34.82,14667.01,82.69,0.18,26
